@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Ciaren team"
+  link: "https://ciaren.com/blog/fix-inflated-totals-after-left-join"
+  review: "A reproducible LEFT JOIN example shows how a non-unique lookup key inflates a total from $330 to $530, then prevents recurrence by checking lookup and output cardinality."
+  tags: "joins, data-quality, cardinality, etl"
