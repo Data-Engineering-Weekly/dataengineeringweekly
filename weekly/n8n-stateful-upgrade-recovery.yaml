@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "MOTSELL Engineering"
+  link: "https://github.com/motsell/n8n-compose-starter/blob/aa9deb5df3b2dd61c8926db6c543493786915252/evidence/major-upgrade-rehearsal-20261128.md"
+  review: "An isolated n8n major-upgrade rehearsal verified persisted execution files across a storage-directory transition and restart, then independently restored the pre-upgrade PostgreSQL and application volumes. One synthetic prerelease case, not a production or stable 3.x guarantee."
+  tags: "workflow-orchestration, storage, backup-restore, platform-reliability"
