@@ -1,0 +1,10 @@
+article:
+  author:
+    linkedin: ""
+    name: "PageIndex"
+    twitter: "https://x.com/PageIndexAI"
+  link: "https://pageindex.ai/blog/do-we-need-ocr"
+  review: "A technical breakdown of why skipping the traditional PDF -> OCR -> Markdown -> LLM pipeline improves structured extraction accuracy on messy multi-page tables and cuts cost by 50%+ (evaluated on LlamaIndex's open-source 370-doc ExtractBench)."
+  reviewer:
+    name: ""
+  tags: "data-engineering, document-ai, pdf-extraction, llm, ocr"
