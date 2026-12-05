@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Kit"
+  link: "https://kit.chcbz.net/collections/commerce/csv-duplicate-header-case.html"
+  review: "A Python standard-library reproduction of duplicate CSV headers losing values in name-based mapping even when row counts agree, with a header-position guard and a readback check."
+  tags: "data-ingestion, csv, data-quality, testing"
