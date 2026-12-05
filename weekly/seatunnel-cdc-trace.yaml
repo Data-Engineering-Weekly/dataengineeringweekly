@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Apache SeaTunnel"
+  link: "https://seatunnel.apache.org/blog/staintrace-row-trace-what-it-proves/"
+  review: "A practical way to separate queue residence and writer return from transaction commit and application-visible data. The walkthrough uses six synthetic rows to demonstrate the trace format and its limits, not as a throughput benchmark."
+  tags: "change-data-capture, observability, streaming, data-pipelines"
