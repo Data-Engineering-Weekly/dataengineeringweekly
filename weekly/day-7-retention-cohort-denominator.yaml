@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Israel Diego Guerra"
+  link: "https://github.com/israeldi/israeldi/blob/main/ds-ml-interview-masterpack-free-preview.md"
+  review: "A runnable SQLite lesson showing how first-observed cohorts, duplicate activity rows, and exact return-day definitions affect retention calculations. Includes fictional data, the complete query, expected output, and explicit limits around observation history and signup attribution."
+  tags: "sql, analytics, data-quality, metrics"
