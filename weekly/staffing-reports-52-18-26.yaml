@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Tim Pike"
+  link: "https://timpike.dev/blog/staffing-reports-52-18-26"
+  review: "Two staffing queries return 52 and 18 for a plan that calls for 26. The first query counts each shift twice after a join. The second uses SUM(DISTINCT) and drops a real shift because two shifts have the same headcount. The article includes a runnable synthetic fixture and shows how defining one row per shift fixes both mistakes."
+  tags: "sql, data-modeling, data-quality"
