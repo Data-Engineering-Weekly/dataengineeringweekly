@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "StackTakt"
+  link: "https://dev.to/stacktakt/the-320-invoice-for-a-160-order-2mhh"
+  review: "A runnable SQLite case in which joining order lines and captures makes a $160 order look paid at $320, with a grain-preserving fix and regression tests."
+  tags: "data-modeling, sql, sqlite, testing"
