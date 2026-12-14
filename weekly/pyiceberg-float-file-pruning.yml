@@ -1,0 +1,7 @@
+article:
+  author:
+    linkedin: "https://www.linkedin.com/in/ethan-wang-8867aa2a9"
+    name: "Ethan Wang"
+  link: "https://facewang753.github.io/pyiceberg-float-pruning"
+  review: "A short debugging story from Apache Iceberg's Python client: an equality filter on a float column returned no rows because file pruning compared a 32-bit min/max bound with a 64-bit literal. It ends with three tests worth running against any engine that skips files from statistics."
+  tags: "apache-iceberg, pyiceberg, file-pruning, data-quality, testing"
