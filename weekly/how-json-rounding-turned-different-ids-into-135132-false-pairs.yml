@@ -1,0 +1,5 @@
+article:
+  author:
+    name: "Qilivo Research"
+  link: "https://qilivo.com/research/json-joins-study/"
+  tags: "JSON, join keys, floating-point precision, data quality"
