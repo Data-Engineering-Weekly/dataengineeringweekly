@@ -1,0 +1,7 @@
+article:
+  author:
+    linkedin: "https://www.linkedin.com/in/m-lareb-zafar-907a2598"
+    name: "Mohammad Lareb Zafar"
+  link: "https://zlareb1.hashnode.dev/ran-it-on-clickhouse-1-5-tib-of-github-events-in-423-gib"
+  review: "One system.columns query on the public play.clickhouse.com server shows how 4.97 TiB of GitHub events (11.2 billion rows, 54 columns) end up as 423 GiB on disk, then breaks the 12x ratio down per column: near-empty arrays shrink over 1,000x, free-text bodies still get about 12x, and two same-sized SHA columns compress very differently. Every query is included, so readers can run the same check on their own tables."
+  tags: "compression, columnar-storage, clickhouse, storage, analytics"
