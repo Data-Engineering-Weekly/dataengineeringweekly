@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Sako Ranj"
+  link: "https://medium.com/@sakoranj2001/your-airflow-dag-passed-code-review-it-will-still-break-at-3am-9923287077b7"
+  review: "Airflow accepts DAGs with no retries, no execution_timeout, no failure alert, a start_date of datetime.now(), or depends_on_past combined with catchup, and none of these show up as errors until a pipeline stalls. The article walks through why each of these fails in production (including a depends_on_past case tested on an Airflow 3 scheduler, where later runs stay running with no error) and how to catch them in CI and in the Airflow UI with Dagwick, an open-source (MIT) DAG linter."
+  tags: "airflow, orchestration, data-quality, ci, best-practices"
