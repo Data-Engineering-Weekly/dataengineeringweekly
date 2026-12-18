@@ -1,0 +1,7 @@
+article:
+  author:
+    linkedin: "https://www.linkedin.com/in/fircelik"
+    name: "Firat Celik"
+  link: "https://firatcelik.tech/writing/six-languages-one-messy-pipeline-gh-archive-benchmark"
+  review: "A reproducible benchmark that runs the same production-shaped pipeline, hourly gzipped GH Archive JSON to bronze, silver and gold Parquet, with quarantine, data quality reports, incremental state, a data science stage and an Iceberg V2 table stage, in Go, Rust, Python, Java, .NET and Julia. The scale points cover 1.87M (12 h), 7.65M (48 h) and 25.12M (168 h) events, and every output is checked by an independent verifier before its timing is counted. Rust had the lowest wall time and vCPU-seconds per million events on the primary cell, but failed both memory caps, while Java, Go and Julia passed 2 GB and 4 GB heap caps. The write-up also covers a bug in the authors' own hash set behind the .NET and Java timeouts at 7-day scale, and ends with a decision matrix for platform architects. Code, raw results and pinned versions are in a public repository."
+  tags: "benchmark, etl, data-pipelines, parquet, iceberg, rust, go, python"
