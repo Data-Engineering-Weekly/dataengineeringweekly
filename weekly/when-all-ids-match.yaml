@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Zack Shi"
+  link: "https://shizhen-yi.github.io/shizhen-yi/batch-proof/run-join.html"
+  review: "An evaluation pipeline pairs every question with exactly one answer and still grades the wrong run. Six reproducible SQLite joins show why a row count misses the swap, how two exports double the denominator, and where a composite key needs independent evidence of file origin."
+  tags: "data quality, SQL, batch processing, data lineage"
