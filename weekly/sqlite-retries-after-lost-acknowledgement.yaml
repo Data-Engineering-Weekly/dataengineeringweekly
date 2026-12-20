@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Monika Dvořáčková"
+  link: "https://dev.to/monika_dvokov_98cd323/the-write-succeeded-the-reply-never-arrived-would-you-retry-2jb1"
+  review: "A synthetic SQLite exercise separates a missing acknowledgement from a missing commit. Retrying under the original operation ID leaves one recorded effect; using a fresh ID creates a second effect, while reusing an ID with a different payload is rejected. The example explains why an application-local receipt cannot prove a write to a separate service."
+  tags: "sqlite, transactions, idempotency, data-reliability"
