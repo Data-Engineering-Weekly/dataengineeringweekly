@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Photon Research"
+  link: "https://photonresearch.dev/photondata-snapshots"
+  review: "Two price files have the same symbols, dates and row counts. A join on symbol and session finds a revised close that changes the answer to a threshold check. The runnable example builds both Parquet files from fictional rows and explains when to use a full outer join to find added or missing dates."
+  tags: "data quality, Parquet, DuckDB, reproducibility"
