@@ -1,0 +1,7 @@
+article:
+  author:
+    linkedin: "https://www.linkedin.com/in/ethan-wang-8867aa2a9"
+    name: "Ethan Wang"
+  link: "https://facewang753.github.io/dbt-duckdb-round-trip"
+  review: "A debugging story from dbt-duckdb's external materialization: a model writes files and a view reads them back, and in four cases the view did not match the model (a date that moved by a month, a decimal read back as text, values under the wrong column names, types that depended on what was in the run). It ends with a small comparison test for any system that writes data and reads it back."
+  tags: "dbt, duckdb, parquet, data-quality, testing"
