@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "TovaHub"
+  link: "https://dev.to/tovahub/how-daily-backups-can-leave-45-hours-of-orders-to-check-e7m"
+  review: "A Python recovery drill shows how a payment can settle before a database snapshot but reach the order table afterward. Compare three reconciliation windows against the same four payments to see which records each window misses."
+  tags: "data-recovery, reconciliation, event-time, python"
