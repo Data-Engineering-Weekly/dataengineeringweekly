@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Metric Oak"
+  link: "https://metricoak.com/report/data-platform-outcomes"
+  review: "An analysis of 100 customer stories published by Databricks and Snowflake. 57 report no cost result, and the median reduction among 44 comparable figures is 50%. Vendors chose these stories, so the figures are a ceiling. The CSV is free to download."
+  tags: "data-platforms, migration, cost, case-studies"
