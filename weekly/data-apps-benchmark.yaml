@@ -1,0 +1,8 @@
+article:
+  author:
+    name: "Deepnote"
+    linkedin: "https://www.linkedin.com/company/deepnote/"
+    twitter: "@DeepnoteHQ"
+  link: "https://deepnote.com/research/data-apps-benchmark"
+  review: "Five coding agents built 250 apps from synthetic records across 11 services. Of the 241 apps that ran, 66 contained serious data errors. The study shows how to check units, record selection and calculations against source data. Deepnote conducted the study and was not among the tools evaluated."
+  tags: "data quality, analytics engineering, data validation, testing, coding agents"
