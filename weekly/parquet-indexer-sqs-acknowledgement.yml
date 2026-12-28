@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Evgenii Orlov"
+  link: "https://lynxdb.org/blog/lake-indexing/"
+  review: "When is it safe to acknowledge an SQS event if a Parquet indexer writes a sidecar and publishes its manifest separately? Two crash tests compare acknowledgement after manifest publication with earlier acknowledgement and backfill. The article explains idempotent conditional writes, ETag checks and what the recovery path costs."
+  tags: "parquet, s3, sqs, indexing, reliability, data engineering"
