@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Mahitha Adapa"
+  link: "https://github.com/mahitha-ada/kafka-streams/blob/main/benchmark/README.md"
+  review: "Can a Kafka producer tell when a stream processor stalls? This walkthrough pauses a Kafka Streams JVM for six seconds and compares producer acknowledgments with committed outputs. In five paired trials, acknowledgment p95 stayed near 10 ms while median trial p95 output latency rose from 2.12 to 7.76 seconds. Includes Docker Compose instructions, a Python driver and per-trial results."
+  tags: "apache-kafka, stream-processing, data-reliability, observability, chaos-engineering"
