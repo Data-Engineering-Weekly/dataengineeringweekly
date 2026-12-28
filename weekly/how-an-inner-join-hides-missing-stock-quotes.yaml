@@ -1,0 +1,7 @@
+article:
+  author:
+    name: "Feel.cash"
+    twitter: "feeldotcash"
+  link: "https://docs.feel.cash/developers-and-integrators/missing-stock-quotes-sql"
+  review: "A SQL exercise on a join that preserves all 210 groups while masking five cases where the token with the lowest noon quote has no midnight price. Compare two sampling rules, inspect the affected rows and test a tied minimum in PostgreSQL or DuckDB."
+  tags: "sql, data-quality, joins, postgresql, duckdb"
