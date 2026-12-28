@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Dataviqo"
+  link: "https://www.dataviqo.com/tools/the-extra-row"
+  review: "What if a weekly export doubles spend without changing cost per lead? A grand total sits below the campaign rows. Import all three rows and the ratio still looks right. This exercise shows how to compare the sum of the detail rows with the original total and catch the duplicate before it reaches a dashboard."
+  tags: "data-quality, reconciliation, csv, testing"
