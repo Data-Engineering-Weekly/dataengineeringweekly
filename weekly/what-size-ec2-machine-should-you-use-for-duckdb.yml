@@ -4,5 +4,5 @@ article:
     name: "Robin Linacre"
     twitter: "@robinlinacre"
   link: "https://www.robinlinacre.com/duckdb_2_ec2_scaling/"
-  review: "When a DuckDB query is slow, should you pay for more cores or more RAM? Thousands of EC2 benchmarks on datasets of up to 60 billion rows show why a large join can benefit from more threads while a simple sum can get slower. Interactive charts let readers compare query times, CPU use and memory across workloads."
+  review: "When a DuckDB query is slow, should you pay for more cores or more RAM? Thousands of EC2 benchmarks on datasets of up to 60 billion rows show why a large join can benefit from more threads while a simple sum can get slower. Interactive charts let readers compare elapsed time and total CPU time at different thread counts."
   tags: "DuckDB, Amazon EC2, SQL, benchmarking, query performance"
