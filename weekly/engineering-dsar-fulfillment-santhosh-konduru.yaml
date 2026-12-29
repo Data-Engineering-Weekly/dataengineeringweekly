@@ -1,0 +1,17 @@
+article:
+  link: "https://medium.com/@ksancha64/engineering-dsar-fulfillment-finding-one-person-across-every-system-c6c282b7d993"
+  author:
+    name: "Santhosh Konduru"
+    linkedin: "https://www.linkedin.com/in/ksanthosh6724"
+    twitter: ""
+  reviewer:
+    name: ""
+    linkedin: ""
+    twitter: ""
+  review: "A practical pipeline design for DSAR fulfillment: identity resolution across systems, PII discovery and correlation, idempotent per-system fan-out, backups and downstream copies, and an audit-ready evidence ledger, mapped to GDPR and CCPA response deadlines."
+  tags:
+    - privacy-engineering
+    - data-governance
+    - dsar
+    - gdpr
+    - data-lineage
