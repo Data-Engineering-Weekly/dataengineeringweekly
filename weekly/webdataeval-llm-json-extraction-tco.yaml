@@ -1,0 +1,7 @@
+article:
+  author:
+    name: "WebDataEval"
+    twitter: "https://x.com/Heavenbuildslab"
+  link: "https://webdataeval.com/benchmarks/llm-json-extraction-vs-markdown-cost-2026/"
+  review: "A reproducible 100K-page cost breakdown comparing built-in LLM JSON extraction against decoupled Markdown scraping plus a Flash LLM, backed by MIT-licensed scripts and raw CSVs."
+  tags: "data-ingestion, web-scraping, llm-cost, benchmarks"
