@@ -1,0 +1,8 @@
+article:
+  author:
+    linkedin: "https://www.linkedin.com/in/momenelshamy"
+    name: "Momen Elshamy (InstallRate)"
+    twitter: "Momen2288"
+  link: "https://installrate.com/findings/pgvector-vs-vector-databases/"
+  review: "Which vector store do AI models reach for when nobody names one? Claude, GPT and Gemini got five build tasks that need embeddings stored and searched, 30 answers in total. pgvector was picked in 10, Qdrant and Chroma in 5 each, Pinecone and FAISS in 2 each, and 6 answers kept the vectors in memory. Gemini never picked pgvector. The page states its small sample and its limits, and every raw answer is public."
+  tags: "vector-database, postgres, pgvector, rag, ai"
