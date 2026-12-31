@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "Pratik Mane"
+  link: "https://www.datawarehouse.blog/posts/spark/incremental-loads-watermarks-and-change-data-feed"
+  review: "Shows why a plain high-watermark load silently drops late rows, then fixes it with an overlap window and Delta Change Data Feed, with code you can run."
+  tags: "delta lake, incremental load, change data feed, databricks, spark"
