@@ -1,0 +1,6 @@
+article:
+  author:
+    name: "FOVIQ Tools"
+  link: "https://github.com/tamurtariq/spreadsheet-health-checker/blob/master/docs/join-contract.md"
+  review: "A read-only SQLite example shows how reducing a lookup to one price per SKU preserves the row count, units and unmatched count while assigning another store's price to an order. Includes an independently specified answer key."
+  tags: "sql, data-quality, joins, regression-testing"
